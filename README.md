@@ -1,5 +1,3 @@
-# PRODIGY_CS_01
-
 🛡️ Caesar Cipher GUI Tool
 
 This is a simple Python-based Caesar Cipher encryption and decryption tool built using Tkinter.
